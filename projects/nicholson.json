@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "project_id": "vdac1",
-  "title": "VDAC1 (2JK4) Structure Atlas",
-  "description": "Standalone private Structure Atlas for human VDAC1 (PDB 2JK4, complete 11,000-model 11-method AIS conformational cohort). Maintained independently of the Jernigan and Domenico project registries.",
+  "project_id": "nicholson",
+  "title": "Nicholson Structure Atlas",
+  "description": "Private Structure Atlas for the Nicholson project (human VDAC1, PDB 2JK4, complete 11,000-model 11-method AIS conformational cohort). Maintained independently of the Jernigan and Domenico project registries.",
   "repository": "benavt/structure-atlas-registry",
   "canonical_site": "https://vdac1-structure-atlas.pages.dev/",
   "access_mode": "private",

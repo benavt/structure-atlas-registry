@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "project_id": "royer",
+  "title": "Royer Structure Atlas (ARF GTPase Family)",
+  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Currently includes anchor target human ARF6 (PDB 2J5X / BMRB 52984); phylogenetic family expansion targets are tracked in benavt/royer prior to Atlas staging.",
+  "repository": "benavt/royer",
+  "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/royer/",
+  "access_mode": "private",
+  "demo_site": null,
+  "staged_targets": [
+    {
+      "target_id": "2j5x",
+      "display_name": "2J5X · ARF6",
+      "status": "sandbox_draft",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/2j5x/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/652161",
+      "residue_scopes": [
+        "full175 (A:1-175, 175 aa)",
+        "a11-175 (A:11-175, 165 aa; exclude N-terminal 1-10)"
+      ],
+      "notes": "Human ARF6 canonical 175-aa construct (UniProt P62330; 100% sequence match to BMRB 52984). Complete 11,000-model 11-method AIS cohort (plus 1,000-model OpenProtein Gibbs cohort integrated in portal views) with ProteinEBM Model 6 + KBF scores. Zenodo Sandbox v1.2.0 DOI: 10.5072/zenodo.652161 (Concept DOI: 10.5072/zenodo.647436)."
+    }
+  ],
+  "targets": []
+}

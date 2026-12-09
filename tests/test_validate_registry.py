@@ -55,13 +55,22 @@ def _make_target(target_id: str, owner: str, projects: list[str], doi: str) -> d
 def test_repo_registry_is_valid() -> None:
     root = Path(__file__).resolve().parent.parent
     summary = validate_registry(root)
-    assert summary["projects_validated"] == 6
-    assert "vdac1" in summary["project_target_links"]
+    assert summary["projects_validated"] == 11
+    assert "nicholson" in summary["project_target_links"]
+    assert "snell" in summary["project_target_links"]
+    assert "royer" in summary["project_target_links"]
     for pid in ("jernigan", "domenico"):
         raw = (root / "projects" / f"{pid}.json").read_text(encoding="utf-8").lower()
-        assert "2jk4" not in raw and "vdac1" not in raw
+        assert "2jk4" not in raw and "vdac1" not in raw and "nicholson" not in raw
     jernigan_raw = (root / "projects" / "jernigan.json").read_text(encoding="utf-8").lower()
     assert "2j5x" not in jernigan_raw and "arf6" not in jernigan_raw
+    royer_raw = (root / "projects" / "royer.json").read_text(encoding="utf-8").lower()
+    assert '"2j5x"' in royer_raw
+    ls_ais_raw = (root / "projects" / "ls-ais.json").read_text(encoding="utf-8").lower()
+    snell_raw = (root / "projects" / "snell.json").read_text(encoding="utf-8").lower()
+    for tid in ("pdcd2", "cit", "hsph1"):
+        assert f'"{tid}"' not in ls_ais_raw
+        assert f'"{tid}"' in snell_raw
 
 
 def test_linked_list_and_cross_project_reuse(tmp_path: Path) -> None:

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "project_id": "snell",
+  "title": "Snell Structure Atlas",
+  "description": "Eddie Snell / HWI SAXS conformational ensemble atlases (PDCD2, CIT, HSPH1, BLM, IQGAP1, MCRS1, NCOA1, PRDM2, PTPN13).",
+  "repository": "benavt/snell-targets",
+  "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/snell/",
+  "access_mode": "private",
+  "demo_site": null,
+  "staged_targets": [
+    {
+      "target_id": "pdcd2",
+      "display_name": "PDCD2",
+      "status": "sandbox_draft",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/pdcd2/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/652173",
+      "residue_scopes": [
+        "all (A:1-364, 364 aa)",
+        "lid-and-interior (A:120-170 + A:220-270, 102 aa)"
+      ],
+      "notes": "Complete 11,000-model cohort across 11 sampling methods with ProteinEBM M6 + KBF + FoXS SAXS (q<=0.50 & q<=0.45). Zenodo Sandbox v1.2.0 DOI: 10.5072/zenodo.652173 (Concept DOI: 10.5072/zenodo.647668)."
+    },
+    {
+      "target_id": "cit",
+      "display_name": "CIT · PH domain (O14578)",
+      "status": "sandbox_draft",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/cit/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/652174",
+      "residue_scopes": [
+        "all (A:1-153, 153 aa)"
+      ],
+      "notes": "Complete 11,000-model cohort across 11 sampling methods with ProteinEBM M6 + KBF + FoXS SAXS (q<=0.38). Construct covers UniProt O14578 residues 1430-1572 (PH domain) with N-terminal His tag. Zenodo Sandbox v1.2.0 DOI: 10.5072/zenodo.652174 (Concept DOI: 10.5072/zenodo.647651)."
+    },
+    {
+      "target_id": "hsph1",
+      "display_name": "HSPH1 · Homodimer",
+      "status": "sandbox_draft",
+      "model_count": 7000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hsph1/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/652175",
+      "residue_scopes": [
+        "all (A:1-117 + B:1-117, 234 aa)"
+      ],
+      "notes": "Complete 7,000-model homodimer cohort across 7 multimer-capable sampling methods with ProteinEBM M6 + KBF + FoXS SAXS. Construct 12757 covers UniProt Q92598 residues 696-802 with N-terminal His tag. Zenodo Sandbox v1.2.0 DOI: 10.5072/zenodo.652175 (Concept DOI: 10.5072/zenodo.647647)."
+    }
+  ],
+  "targets": []
+}

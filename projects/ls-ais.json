@@ -2,52 +2,12 @@
   "schema_version": 1,
   "project_id": "ls-ais",
   "title": "LS_AIS Structure Atlas",
-  "description": "LS_AIS conformational ensemble atlases. Starting with PDCD2 (full 11,000-model cohort); legacy LS_AIS targets (HSPH1, DOC1-CDK2, DOC1R-CDK2, CDK2-DOC1 monomers, CIT) will migrate into this registry.",
+  "description": "LS_AIS conformational ensemble atlases for CDK2-DOC1, CDK2-DOC1R, DOC1/DOC1R dimers, CDK2 monomer, and legacy HSPH1-4006. Non-CDK2 SAXS targets (PDCD2, CIT, HSPH1) migrated to projects/snell.json.",
   "repository": "benavt/LS_AIS",
   "canonical_site": "https://ls-ais-structure-atlas.pages.dev/",
   "access_mode": "private",
   "demo_site": null,
   "staged_targets": [
-    {
-      "target_id": "pdcd2",
-      "display_name": "PDCD2",
-      "status": "sandbox_draft",
-      "model_count": 11000,
-      "structure_clustering_ref": "v0.5.1",
-      "target_url": "https://ls-ais-structure-atlas.pages.dev/targets/pdcd2/",
-      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/648345",
-      "residue_scopes": [
-        "all (A:1-364, 364 aa)",
-        "lid-and-interior (A:120-170 + A:220-270, 102 aa)"
-      ],
-      "notes": "Complete 11,000-model cohort across 11 sampling methods with ProteinEBM M6 + FoXS SAXS (q<=0.50 & q<=0.45). Zenodo Sandbox v1.1.0 DOI: 10.5072/zenodo.648345 (Concept DOI: 10.5072/zenodo.647668)."
-    },
-    {
-      "target_id": "cit",
-      "display_name": "CIT · Citron kinase domain",
-      "status": "sandbox_draft",
-      "model_count": 11000,
-      "structure_clustering_ref": "v0.5.1",
-      "target_url": "https://ls-ais-structure-atlas.pages.dev/targets/cit/",
-      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/648346",
-      "residue_scopes": [
-        "all (A:1-153, 153 aa)"
-      ],
-      "notes": "Complete 11,000-model cohort across 11 sampling methods with ProteinEBM M6 + FoXS SAXS (q<=0.38). Zenodo Sandbox v1.1.0 DOI: 10.5072/zenodo.648346 (Concept DOI: 10.5072/zenodo.647651)."
-    },
-    {
-      "target_id": "hsph1",
-      "display_name": "HSPH1 · Homodimer",
-      "status": "sandbox_draft",
-      "model_count": 7000,
-      "structure_clustering_ref": "v0.5.1",
-      "target_url": "https://ls-ais-structure-atlas.pages.dev/targets/hsph1/",
-      "zenodo_sandbox_url": "https://sandbox.zenodo.org/records/648347",
-      "residue_scopes": [
-        "all (A:1-117 + B:1-117, 234 aa)"
-      ],
-      "notes": "Complete 7,000-model homodimer cohort across 7 multimer-capable sampling methods with ProteinEBM M6 + FoXS SAXS. Zenodo Sandbox v1.1.0 DOI: 10.5072/zenodo.648347 (Concept DOI: 10.5072/zenodo.647647)."
-    },
     {
       "target_id": "cdk2-inactive-foxs",
       "display_name": "CDK2–DOC1 & CDK2–DOC1R · Inactive & FoXS Cohorts (18 Views)",

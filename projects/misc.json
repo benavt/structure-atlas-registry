@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "project_id": "misc",
+  "title": "Misc Structure Atlas",
+  "description": "Miscellaneous conformational ensemble targets (Adk, MAD2, SLM1).",
+  "repository": "benavt/structure-atlas-registry",
+  "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/misc/",
+  "access_mode": "private",
+  "demo_site": null,
+  "staged_targets": [
+    {
+      "target_id": "ecoli_adk_1ake",
+      "display_name": "E. coli Adk · 1AKE / 4AKE",
+      "status": "sandbox_draft",
+      "model_count": 11004,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/ecoli_adk_1ake/"
+    },
+    {
+      "target_id": "mad2",
+      "display_name": "MAD2 · 1KLQ / 1S2H",
+      "status": "sandbox_draft",
+      "model_count": 11003,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/mad2/"
+    }
+  ],
+  "targets": []
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "project_id": "wang",
+  "title": "Wang Structure Atlas",
+  "description": "Wang conformational ensemble atlases (ApoE4, Reelin).",
+  "repository": "benavt/structure-atlas-registry",
+  "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/wang/",
+  "access_mode": "private",
+  "demo_site": null,
+  "staged_targets": [],
+  "targets": []
+}
