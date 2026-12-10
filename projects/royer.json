@@ -303,6 +303,34 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 181 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
     },
     {
+      "target_id": "sc_cin4",
+      "display_name": "Sc Cin4 / ARL2 ortholog (P39110) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/sc_cin4/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-191 (191 aa))",
+        "core (A:14-191 (178 aa, excludes N-terminal 1-13))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 191 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+    },
+    {
+      "target_id": "ec_sar1",
+      "display_name": "Ec Sar1 (Q8SS09) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/ec_sar1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-221 (221 aa))",
+        "core (A:23-221 (199 aa, excludes N-terminal region 1-22))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 221 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=3)."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 · P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
