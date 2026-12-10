@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project_id": "royer",
   "title": "Royer Structure Atlas (ARF GTPase Family)",
-  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 12 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, ciliary/lysosomal/MT ARLs, SAR1A, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
+  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 14 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, fungal/ciliary/lysosomal/MT ARLs, SAR1A/B, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
   "repository": "benavt/royer",
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/royer/",
   "access_mode": "private",
@@ -189,6 +189,34 @@
         "core (A:15-196 (182 aa, conserved G-domain core))"
       ],
       "notes": "Canonical full-length Tt MglA (Q5SJ82) (196 aa, Thermus thermophilus (strain ATCC 27634 / DSM 579 / HB8), Prokaryotic MglA (Thermophilic Bacterial Ancestor)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "sc_arl1",
+      "display_name": "Sc Arl1p (P38116) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/sc_arl1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full183 (A:1-183 (183 aa))",
+        "core (A:16-183 (168 aa, excludes N-terminal amphipathic helix 1-15))"
+      ],
+      "notes": "Canonical full-length Sc Arl1p (P38116) (183 aa, Saccharomyces cerevisiae, Fungal ARL1). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "hs_sar1b",
+      "display_name": "Hs SAR1B (Q9Y6B6) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_sar1b/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full198 (A:1-198 (198 aa))",
+        "core (A:23-198 (176 aa, excludes N-terminal amphipathic helix 1-22))"
+      ],
+      "notes": "Canonical full-length Hs SAR1B (Q9Y6B6) (198 aa, Homo sapiens, SAR1 (COPII)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
     }
   ],
   "targets": []
