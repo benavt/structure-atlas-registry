@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project_id": "royer",
   "title": "Royer Structure Atlas (ARF GTPase Family)",
-  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 17 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, fungal/ciliary/lysosomal/MT ARLs, SAR1A/B, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
+  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 18 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, fungal/ciliary/lysosomal/MT ARLs, SAR1A/B, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
   "repository": "benavt/royer",
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/royer/",
   "access_mode": "private",
@@ -259,6 +259,20 @@
         "core (A:23-190 (168 aa, excludes N-terminal helix 1-22))"
       ],
       "notes": "Canonical full-length Sc Sar1 (P20606) (190 aa, Saccharomyces cerevisiae (strain ATCC 204508 / S288c), SAR1 Clade (Fungal COPII)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "cr_arl3",
+      "display_name": "Cr ARL3 (A8ISN6) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/cr_arl3/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full177 (A:1-177 (177 aa))",
+        "core (A:15-177 (163 aa, excludes N-terminal helix 1-14))"
+      ],
+      "notes": "Canonical full-length Cr ARL3 (A8ISN6) (177 aa, Chlamydomonas reinhardtii, ARL3 Ciliary Clade (Algal)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
     }
   ],
   "targets": []
