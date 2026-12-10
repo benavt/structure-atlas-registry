@@ -10,7 +10,7 @@
   "staged_targets": [
     {
       "target_id": "2j5x",
-      "display_name": "2J5X · ARF6",
+      "display_name": "2J5X \u00b7 ARF6",
       "status": "sandbox_draft",
       "model_count": 11000,
       "structure_clustering_ref": "v0.5.7",
@@ -24,7 +24,7 @@
     },
     {
       "target_id": "hs_arf1",
-      "display_name": "Hs ARF1 WT (P84077) · Gibbs-1000",
+      "display_name": "Hs ARF1 WT (P84077) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -38,7 +38,7 @@
     },
     {
       "target_id": "sc_arf1",
-      "display_name": "Sc Arf1p (P11076) · Gibbs-1000",
+      "display_name": "Sc Arf1p (P11076) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -52,7 +52,7 @@
     },
     {
       "target_id": "mm_arl3",
-      "display_name": "Mm ARL3 (Q9WUL7) · Gibbs-1000",
+      "display_name": "Mm ARL3 (Q9WUL7) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -66,7 +66,7 @@
     },
     {
       "target_id": "hs_arf5",
-      "display_name": "Hs ARF5 (P84085) · Gibbs-1000",
+      "display_name": "Hs ARF5 (P84085) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -80,7 +80,7 @@
     },
     {
       "target_id": "hs_arf1_i42s",
-      "display_name": "Hs ARF1 I42S (P84077 · BMRB 53512) · Gibbs-1000",
+      "display_name": "Hs ARF1 I42S (P84077 \u00b7 BMRB 53512) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -90,11 +90,11 @@
         "full181 (A:1-181 (181 aa))",
         "core (A:15-181 (167 aa, excludes N-terminal amphipathic helix 1-14))"
       ],
-      "notes": "Canonical full-length Hs ARF1 I42S (P84077 · BMRB 53512) (181 aa, Homo sapiens, Class I ARF (Allosteric Mutant)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+      "notes": "Canonical full-length Hs ARF1 I42S (P84077 \u00b7 BMRB 53512) (181 aa, Homo sapiens, Class I ARF (Allosteric Mutant)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
     },
     {
       "target_id": "hs_sar1a",
-      "display_name": "Hs SAR1A (Q9NR31) · Gibbs-1000",
+      "display_name": "Hs SAR1A (Q9NR31) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -108,7 +108,7 @@
     },
     {
       "target_id": "hs_arl2",
-      "display_name": "Hs ARL2 (P36404) · Gibbs-1000",
+      "display_name": "Hs ARL2 (P36404) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -122,7 +122,7 @@
     },
     {
       "target_id": "hs_arl8b",
-      "display_name": "Hs ARL8B (Q9NVJ2) · Gibbs-1000",
+      "display_name": "Hs ARL8B (Q9NVJ2) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -136,7 +136,7 @@
     },
     {
       "target_id": "ca_arf3",
-      "display_name": "Ca Arf3p / ARF6 ortholog (A0A1D8PJ64) · Gibbs-1000",
+      "display_name": "Ca Arf3p / ARF6 ortholog (A0A1D8PJ64) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -150,7 +150,7 @@
     },
     {
       "target_id": "cr_arl6",
-      "display_name": "Cr ARL6 / BBS3 (A8JF99) · Gibbs-1000",
+      "display_name": "Cr ARL6 / BBS3 (A8JF99) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -164,7 +164,7 @@
     },
     {
       "target_id": "mx_mgla",
-      "display_name": "Mx MglA (Q1DB04) · Gibbs-1000",
+      "display_name": "Mx MglA (Q1DB04) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -178,7 +178,7 @@
     },
     {
       "target_id": "tt_mgla",
-      "display_name": "Tt MglA (Q5SJ82) · Gibbs-1000",
+      "display_name": "Tt MglA (Q5SJ82) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -192,7 +192,7 @@
     },
     {
       "target_id": "sc_arl1",
-      "display_name": "Sc Arl1p (P38116) · Gibbs-1000",
+      "display_name": "Sc Arl1p (P38116) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -206,7 +206,7 @@
     },
     {
       "target_id": "hs_sar1b",
-      "display_name": "Hs SAR1B (Q9Y6B6) · Gibbs-1000",
+      "display_name": "Hs SAR1B (Q9Y6B6) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -220,7 +220,7 @@
     },
     {
       "target_id": "hs_arl1",
-      "display_name": "Hs ARL1 (P40616) · Gibbs-1000",
+      "display_name": "Hs ARL1 (P40616) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -234,7 +234,7 @@
     },
     {
       "target_id": "at_arf1",
-      "display_name": "At ARFA1c (P36397) · Gibbs-1000",
+      "display_name": "At ARFA1c (P36397) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -248,7 +248,7 @@
     },
     {
       "target_id": "sc_sar1",
-      "display_name": "Sc Sar1 (P20606) · Gibbs-1000",
+      "display_name": "Sc Sar1 (P20606) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -262,7 +262,7 @@
     },
     {
       "target_id": "cr_arl3",
-      "display_name": "Cr ARL3 (A8ISN6) · Gibbs-1000",
+      "display_name": "Cr ARL3 (A8ISN6) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -276,7 +276,7 @@
     },
     {
       "target_id": "hs_arl8a",
-      "display_name": "Hs ARL8A (Q96BM9) · Gibbs-1000",
+      "display_name": "Hs ARL8A (Q96BM9) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -290,7 +290,7 @@
     },
     {
       "target_id": "pf_arf1",
-      "display_name": "Pf ARF1 (Q7KQL3) · Gibbs-1000",
+      "display_name": "Pf ARF1 (Q7KQL3) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -304,7 +304,7 @@
     },
     {
       "target_id": "sc_cin4",
-      "display_name": "Sc Cin4 / ARL2 ortholog (P39110) · Gibbs-1000",
+      "display_name": "Sc Cin4 / ARL2 ortholog (P39110) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -318,7 +318,7 @@
     },
     {
       "target_id": "ec_sar1",
-      "display_name": "Ec Sar1 (Q8SS09) · Gibbs-1000",
+      "display_name": "Ec Sar1 (Q8SS09) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -332,7 +332,7 @@
     },
     {
       "target_id": "hs_arl15",
-      "display_name": "Hs ARL15 (Q9NXU5) · Gibbs-1000",
+      "display_name": "Hs ARL15 (Q9NXU5) \u00b7 Gibbs-1000",
       "status": "pre_release",
       "model_count": 1000,
       "structure_clustering_ref": "v0.5.7",
@@ -345,26 +345,96 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 204 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=8)."
     },
     {
+      "target_id": "hs_arl3",
+      "display_name": "Hs ARL3 (P36405) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl3/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-182 (182 aa))",
+        "core (A:15-182 (168 aa, excludes N-terminal amphipathic helix 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 182 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=2)."
+    },
+    {
+      "target_id": "sc_arf3",
+      "display_name": "Sc Arf3p (P40994) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/sc_arf3/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-183 (183 aa))",
+        "core (A:15-183 (169 aa, excludes N-terminal amphipathic helix 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 183 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=6)."
+    },
+    {
+      "target_id": "hs_arf4",
+      "display_name": "Hs ARF4 (P18085) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arf4/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-180 (180 aa))",
+        "core (A:15-180 (166 aa, excludes N-terminal amphipathic helix 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 180 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+    },
+    {
+      "target_id": "hs_arl5a",
+      "display_name": "Hs ARL5A (Q9Y689) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl5a/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-179 (179 aa))",
+        "core (A:14-179 (166 aa, excludes N-terminal amphipathic helix 1-13))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 179 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+    },
+    {
+      "target_id": "hs_arl6",
+      "display_name": "Hs ARL6 / BBS3 (Q9H0F7) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl6/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-186 (186 aa))",
+        "core (A:15-186 (172 aa, excludes N-terminal amphipathic helix 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 186 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
-      "display_name": "Rab-28 · P51157 (Dual-Registered from domenico)",
+      "display_name": "Rab-28 \u00b7 P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
       "model_count": 11002,
       "structure_clustering_ref": "v0.5.7",
       "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/ensemble_1948_p51157/",
       "zenodo_sandbox_url": "https://sandbox.zenodo.org/doi/10.5072/zenodo.652178",
       "residue_scopes": [],
-      "notes": "Dual-registered under royer (canonical primary project: domenico). Human Rab-28 (UniProt P51157), 11,002-model 11-method AIS + 2 experimental PDBs (2HXS, 3E5H); cross-linked for Ras-superfamily Rab subfamily comparison. Complete 11,000-model 11-method AIS cohort + 2 experimental PDBs (2HXS, 3E5H; pair TM=0.8872) with ProteinEBM (pred + exp) & 2x11k US-align TM to exp medoids · A:1-177 (P=14, D=54). · KBF scores (100%)."
+      "notes": "Dual-registered under royer (canonical primary project: domenico). Human Rab-28 (UniProt P51157), 11,002-model 11-method AIS + 2 experimental PDBs (2HXS, 3E5H); cross-linked for Ras-superfamily Rab subfamily comparison. Complete 11,000-model 11-method AIS cohort + 2 experimental PDBs (2HXS, 3E5H; pair TM=0.8872) with ProteinEBM (pred + exp) & 2x11k US-align TM to exp medoids \u00b7 A:1-177 (P=14, D=54). \u00b7 KBF scores (100%)."
     },
     {
       "target_id": "6agp",
-      "display_name": "6AGP · RAC1 (Dual-Registered from jernigan)",
+      "display_name": "6AGP \u00b7 RAC1 (Dual-Registered from jernigan)",
       "status": "sandbox_draft",
       "model_count": 11000,
       "structure_clustering_ref": "v0.5.7",
       "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/6agp/",
       "zenodo_sandbox_url": "https://sandbox.zenodo.org/doi/10.5072/zenodo.647654",
       "residue_scopes": [],
-      "notes": "Dual-registered under royer (canonical primary project: jernigan). Human RAC1 (PDB 6AGP), 11,000-model 11-method AIS cohort; cross-linked for Ras-superfamily Rho subfamily comparison. Complete 11,000-model cohort · Residue scope: A:1-181 engineered construct. Zenodo Sandbox DOI: 10.5072/zenodo.648334. · KBF scores (100%)."
+      "notes": "Dual-registered under royer (canonical primary project: jernigan). Human RAC1 (PDB 6AGP), 11,000-model 11-method AIS cohort; cross-linked for Ras-superfamily Rho subfamily comparison. Complete 11,000-model cohort \u00b7 Residue scope: A:1-181 engineered construct. Zenodo Sandbox DOI: 10.5072/zenodo.648334. \u00b7 KBF scores (100%)."
     }
   ],
   "targets": []
