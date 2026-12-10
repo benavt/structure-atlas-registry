@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project_id": "royer",
-  "title": "Royer Structure Atlas (ARF GTPase Family)",
-  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 18 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, fungal/ciliary/lysosomal/MT ARLs, SAR1A/B, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
+  "title": "Royer Structure Atlas (Ras GTPase Superfamily)",
+  "description": "Royer Ras-superfamily small GTPase conformational landscape atlases spanning Arf/Arl/Sar/MglA, Rho, Ras/Rap, Rab, and Ran subfamilies plus GTPase-GEF/GAP complexes. Includes anchor human ARF6 (2j5x), live OpenProtein.AI Gibbs-1000 Cloud Atlases, and dual-registered Ras-superfamily anchors Rab-28 (ensemble_1948_p51157) and RAC1 (6agp).",
   "repository": "benavt/royer",
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/royer/",
   "access_mode": "private",
@@ -273,6 +273,56 @@
         "core (A:15-177 (163 aa, excludes N-terminal helix 1-14))"
       ],
       "notes": "Canonical full-length Cr ARL3 (A8ISN6) (177 aa, Chlamydomonas reinhardtii, ARL3 Ciliary Clade (Algal)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "hs_arl8a",
+      "display_name": "Hs ARL8A (Q96BM9) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl8a/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-186 (186 aa))",
+        "core (A:18-186 (169 aa, excludes N-terminal helix 1-17))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 186 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+    },
+    {
+      "target_id": "pf_arf1",
+      "display_name": "Pf ARF1 (Q7KQL3) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/pf_arf1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-181 (181 aa))",
+        "core (A:15-181 (167 aa, excludes N-terminal helix 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 181 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+    },
+    {
+      "target_id": "ensemble_1948_p51157",
+      "display_name": "Rab-28 · P51157 (Dual-Registered from domenico)",
+      "status": "sandbox_draft",
+      "model_count": 11002,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/ensemble_1948_p51157/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/doi/10.5072/zenodo.652178",
+      "residue_scopes": [],
+      "notes": "Dual-registered under royer (canonical primary project: domenico). Human Rab-28 (UniProt P51157), 11,002-model 11-method AIS + 2 experimental PDBs (2HXS, 3E5H); cross-linked for Ras-superfamily Rab subfamily comparison. Complete 11,000-model 11-method AIS cohort + 2 experimental PDBs (2HXS, 3E5H; pair TM=0.8872) with ProteinEBM (pred + exp) & 2x11k US-align TM to exp medoids · A:1-177 (P=14, D=54). · KBF scores (100%)."
+    },
+    {
+      "target_id": "6agp",
+      "display_name": "6AGP · RAC1 (Dual-Registered from jernigan)",
+      "status": "sandbox_draft",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/6agp/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/doi/10.5072/zenodo.647654",
+      "residue_scopes": [],
+      "notes": "Dual-registered under royer (canonical primary project: jernigan). Human RAC1 (PDB 6AGP), 11,000-model 11-method AIS cohort; cross-linked for Ras-superfamily Rho subfamily comparison. Complete 11,000-model cohort · Residue scope: A:1-181 engineered construct. Zenodo Sandbox DOI: 10.5072/zenodo.648334. · KBF scores (100%)."
     }
   ],
   "targets": []
