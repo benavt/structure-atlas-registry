@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project_id": "royer",
   "title": "Royer Structure Atlas (ARF GTPase Family)",
-  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 14 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, fungal/ciliary/lysosomal/MT ARLs, SAR1A/B, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
+  "description": "Royer ARF/ARL/SAR small GTPase conformational landscape atlases. Includes anchor human ARF6 (PDB 2J5X / BMRB 52984, 11,000-model AIS + 1,000-model Gibbs) and 17 live OpenProtein.AI Gibbs-1000 Cloud Atlas targets across Class I/II/III ARFs, fungal/ciliary/lysosomal/MT ARLs, SAR1A/B, and prokaryotic MglA ancestors; next-stage evolutionary expansion (43 frozen family catalog members) is tracked in benavt/royer.",
   "repository": "benavt/royer",
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/royer/",
   "access_mode": "private",
@@ -217,6 +217,48 @@
         "core (A:23-198 (176 aa, excludes N-terminal amphipathic helix 1-22))"
       ],
       "notes": "Canonical full-length Hs SAR1B (Q9Y6B6) (198 aa, Homo sapiens, SAR1 (COPII)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "hs_arl1",
+      "display_name": "Hs ARL1 (P40616) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full181 (A:1-181 (181 aa))",
+        "core (A:15-181 (167 aa, excludes N-terminal amphipathic helix 1-14))"
+      ],
+      "notes": "Canonical full-length Hs ARL1 (P40616) (181 aa, Homo sapiens, ARL (Golgi)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "at_arf1",
+      "display_name": "At ARFA1c (P36397) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/at_arf1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full181 (A:1-181 (181 aa))",
+        "core (A:15-181 (167 aa, excludes N-terminal amphipathic helix 1-14))"
+      ],
+      "notes": "Canonical full-length At ARFA1c (P36397) (181 aa, Arabidopsis thaliana, Plant Class I ARF). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+    },
+    {
+      "target_id": "sc_sar1",
+      "display_name": "Sc Sar1 (P20606) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/sc_sar1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full190 (A:1-190 (190 aa))",
+        "core (A:23-190 (168 aa, excludes N-terminal helix 1-22))"
+      ],
+      "notes": "Canonical full-length Sc Sar1 (P20606) (190 aa, Saccharomyces cerevisiae (strain ATCC 204508 / S288c), SAR1 Clade (Fungal COPII)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
     }
   ],
   "targets": []
