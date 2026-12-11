@@ -485,6 +485,34 @@
       "notes": "Hs ARFRP1 (Q13795) (ARFRP1 Clade; UniProt Q13795, 201 aa). Complete 1,000-model OpenProtein.AI Gibbs cohort with ProteinEBM Model 6 + KBF scores and R2 model archive."
     },
     {
+      "target_id": "sc_arf2",
+      "display_name": "Sc Arf2p (P19146) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/sc_arf2/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-181 (181 aa))",
+        "core (A:15-181 (167 aa, excludes N-terminal 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 181 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=5, D=4)."
+    },
+    {
+      "target_id": "hs_arl5b",
+      "display_name": "Hs ARL5B (Q96KC2) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl5b/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-179 (179 aa))",
+        "core (A:14-179 (166 aa, excludes N-terminal 1-13))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 179 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=4)."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 \u00b7 P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
