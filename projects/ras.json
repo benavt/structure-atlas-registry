@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project_id": "ras",
   "title": "RAS Structure Atlas",
-  "description": "RAS/RAF signaling conformational ensemble atlases (HRAS, KRAS, BRAF, RAF1).",
+  "description": "Legacy placeholder; RAS/RAF signaling conformational ensemble constructs (HRAS, KRAS4A/4B, BRAF_RBD, RAF1_RBD) have been consolidated into the royer project registry (benavt/royer).",
   "repository": "benavt/structure-atlas-registry",
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/ras/",
   "access_mode": "private",

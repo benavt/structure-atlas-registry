@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project_id": "royer",
-  "title": "Royer Structure Atlas (Ras GTPase Superfamily)",
-  "description": "Royer Ras-superfamily small GTPase conformational landscape atlases spanning Arf/Arl/Sar/MglA, Rho, Ras/Rap, Rab, and Ran subfamilies plus GTPase-GEF/GAP complexes. Includes anchor human ARF6 (2j5x), live OpenProtein.AI Gibbs-1000 Cloud Atlases, and dual-registered Ras-superfamily anchors Rab-28 (ensemble_1948_p51157) and RAC1 (6agp).",
+  "title": "Royer Structure Atlas (Ras GTPase Superfamily & RAS/RAF)",
+  "description": "Royer Ras-superfamily small GTPase and RAS/RAF signaling conformational landscape atlases spanning Arf/Arl/Sar/MglA, Rho, Ras/Rap (including H-Ras/K-Ras4A/K-Ras4B G-domain and B-Raf/RAF1 RBD cohorts), Rab, and Ran subfamilies plus GTPase-GEF/GAP complexes. Includes anchor human ARF6 (2j5x), live OpenProtein.AI Gibbs-1000 Cloud Atlases, and dual-registered Ras-superfamily anchors Rab-28 (ensemble_1948_p51157) and RAC1 (6agp).",
   "repository": "benavt/royer",
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/royer/",
   "access_mode": "private",
