@@ -541,6 +541,62 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 192 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
     },
     {
+      "target_id": "hs_arl4d",
+      "display_name": "Hs ARL4D (P49703) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arl4d/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-201 (201 aa))",
+        "core (A:15-201 (187 aa, excludes N-terminal 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 201 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=9)."
+    },
+    {
+      "target_id": "dm_arf51f",
+      "display_name": "Dm Arf51F / ARF6 (P40946) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/dm_arf51f/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-175 (175 aa))",
+        "core (A:11-175 (165 aa, excludes N-terminal 1-10))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 175 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+    },
+    {
+      "target_id": "pf_arl1",
+      "display_name": "Pf ARL-like (Q8I5A9) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/pf_arl1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-213 (213 aa))",
+        "core (A:18-213 (196 aa, excludes N-terminal 1-17))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 213 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=9)."
+    },
+    {
+      "target_id": "hs_trim23_arf",
+      "display_name": "Hs TRIM23 ARF Domain (P36406 · 390-574) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_trim23_arf/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-185 (185 aa))",
+        "core (A:15-185 (171 aa, excludes N-terminal 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 185 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=6)."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 \u00b7 P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
