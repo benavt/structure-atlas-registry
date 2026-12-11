@@ -443,6 +443,34 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 216 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
     },
     {
+      "target_id": "hs_rac1",
+      "display_name": "Hs Rac1 (P63000 \u00b7 Outgroup) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_rac1/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-192 (192 aa))",
+        "core (A:1-177 (177 aa, G-domain excluding C-terminal HVR 178-192))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 192 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+    },
+    {
+      "target_id": "hs_arf3",
+      "display_name": "Hs ARF3 (P61204) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_arf3/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-181 (181 aa))",
+        "core (A:15-181 (167 aa, excludes N-terminal 1-14))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 181 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 \u00b7 P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
