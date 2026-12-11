@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "project_id": "rpf",
+  "title": "RPF Structure Atlas",
+  "description": "NMR RPF conformational ensemble validation atlases: Gaussia luciferase (GLuc · 7D2O / 9A8V, exclusive to RPF) and five dual-registered CASP17 NESG/BMRB NMR targets (SR215, CmR116, PaT90, StR82, BhR2).",
+  "repository": "benavt/RPF",
+  "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/rpf/",
+  "access_mode": "private",
+  "demo_site": null,
+  "staged_targets": [
+    {
+      "target_id": "gluc_7d2o",
+      "display_name": "GLuc · 7D2O / 9A8V",
+      "status": "sandbox_draft",
+      "model_count": 11029,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/gluc_7d2o/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/doi/10.5072/zenodo.652188",
+      "residue_scopes": [
+        "all (A:1-168, 168 aa)",
+        "core-a14-168 (A:14-168, 155 aa)"
+      ],
+      "notes": "Exclusive RPF project target. Complete 11-method AIS cohort (11,000 pred) + 29 solution NMR exp conformers (7D2O 19 models + 9A8V 10 models); native ProteinEBM Model 6 (t=0.10), KBF scores (100%), US-align TM to 7D2O/9A8V, C-alpha maps & Bonsai. Zenodo Sandbox DOI: 10.5072/zenodo.652189 (Concept DOI: 10.5072/zenodo.652188)."
+    },
+    {
+      "target_id": "sr215",
+      "display_name": "SR215 · BMRB 6366 (3-Tier RPF · Dual-Registered from casp17)",
+      "status": "sandbox_draft",
+      "model_count": 12104,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/sr215/",
+      "zenodo_sandbox_url": "https://sandbox.zenodo.org/doi/10.5072/zenodo.652222",
+      "residue_scopes": [
+        "all (A:1-139, 139 aa)",
+        "res5-95 (A:5-95, 91 aa)",
+        "res32-47-plus78-99 (A:32-47 + A:78-99, 38 aa)",
+        "res32-47-plus78-99-plus121-139 (A:32-47 + A:78-99 + A:121-139, 57 aa)"
+      ],
+      "notes": "Dual-registered under rpf (canonical primary project: casp17). 10 model x residue cohorts with 3-tier RPF integration, ProteinEBM Model 6, MolProbity, and KBF scores (100%). Zenodo Sandbox DOI: 10.5072/zenodo.652223 (Concept DOI: 10.5072/zenodo.652222)."
+    },
+    {
+      "target_id": "cmr116",
+      "display_name": "CmR116 · BMRB 17022 (Dual-Registered from casp17)",
+      "status": "pre_release",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/cmr116/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "all (A:1-131, 131 aa)"
+      ],
+      "notes": "Dual-registered under rpf (canonical primary project: casp17). Complete 11,000-model 11-method AIS cohort with primary & HDBSCAN density clusterings, medoid TM matrices, native Bonsai trees, KBF scores, and packed C-alpha structures."
+    },
+    {
+      "target_id": "pat90",
+      "display_name": "PaT90 · BMRB 7191 (Dual-Registered from casp17)",
+      "status": "pre_release",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/pat90/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "all (A:8-91 retained of 97, 84 aa)",
+        "res24-91 (A:24-91 retained of 97, 68 aa)"
+      ],
+      "notes": "Dual-registered under rpf (canonical primary project: casp17). Complete 11,000-model 11-method AIS cohort across two residue scopes with primary & HDBSCAN density clusterings, medoid TM matrices, Bonsai trees, KBF scores (100%), and packed C-alpha structures."
+    },
+    {
+      "target_id": "str82",
+      "display_name": "StR82 · BMRB 15386 (Dual-Registered from casp17)",
+      "status": "pre_release",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/str82/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "all (A:1-77, 77 aa)"
+      ],
+      "notes": "Dual-registered under rpf (canonical primary project: casp17). Complete 11,000-model 11-method AIS cohort with primary & HDBSCAN density clusterings, medoid TM matrices, native Bonsai trees, KBF scores (100%), and packed C-alpha structures."
+    },
+    {
+      "target_id": "bhr2",
+      "display_name": "BhR2 · BMRB 6717 (Dual-Registered from casp17)",
+      "status": "pre_release",
+      "model_count": 11000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/bhr2/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "all (A:1-107, 107 aa)"
+      ],
+      "notes": "Dual-registered under rpf (canonical primary project: casp17). Complete 11,000-model 11-method AIS cohort with primary & HDBSCAN density clusterings, medoid TM matrices, native Bonsai trees, KBF scores, and packed C-alpha structures."
+    }
+  ],
+  "targets": []
+}
