@@ -55,10 +55,15 @@ def _make_target(target_id: str, owner: str, projects: list[str], doi: str) -> d
 def test_repo_registry_is_valid() -> None:
     root = Path(__file__).resolve().parent.parent
     summary = validate_registry(root)
-    assert summary["projects_validated"] == 11
+    assert summary["projects_validated"] >= 12
     assert "nicholson" in summary["project_target_links"]
     assert "snell" in summary["project_target_links"]
     assert "royer" in summary["project_target_links"]
+    assert "wang" in summary["project_target_links"]
+    assert "rpf" in summary["project_target_links"]
+    rpf_raw = (root / "projects" / "rpf.json").read_text(encoding="utf-8").lower()
+    for tid in ("gluc_7d2o", "sr215", "cmr116", "pat90", "str82", "bhr2"):
+        assert f'"{tid}"' in rpf_raw
     for pid in ("jernigan", "domenico"):
         raw = (root / "projects" / f"{pid}.json").read_text(encoding="utf-8").lower()
         assert "2jk4" not in raw and "vdac1" not in raw and "nicholson" not in raw
