@@ -611,6 +611,34 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 206 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=6, D=7)."
     },
     {
+      "target_id": "hs_cdc42",
+      "display_name": "Hs Cdc42 (P60953) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cdc42/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-191 (191 aa))",
+        "core (A:1-177 (177 aa, G-domain excluding C-term HVR))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 191 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+    },
+    {
+      "target_id": "hs_rheb",
+      "display_name": "Hs Rheb (Q15382) \u00b7 Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_rheb/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-184 (184 aa))",
+        "core (A:1-169 (169 aa, G-domain core))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 184 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=8)."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 \u00b7 P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
