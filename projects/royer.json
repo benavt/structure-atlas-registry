@@ -919,6 +919,20 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, Boltz-2 heterodimer reference; 300 aa complex, dual full + GTPase core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 10], D=[4, 4])."
     },
     {
+      "target_id": "hs_rap1a_ralgds",
+      "display_name": "Hs Rap1A : RalGDS RBD (Effector Complex) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_rap1a_ralgds/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-167 + B:1-97 (264 aa complex))",
+        "core (A:1-167 (167 aa GTPase chain))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, Boltz-2 heterodimer reference; 264 aa complex, dual full + GTPase core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[5, 4])."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 · P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
