@@ -1045,6 +1045,34 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 73 aa, dual full + core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[3, 4])."
     },
     {
+      "target_id": "kras4b_g12v_gdom",
+      "display_name": "Hs K-Ras4B G12V G-domain C118S (P01116-2 · 1-168) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/kras4b_g12v_gdom/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full168 (A:1-168 (168 aa K-Ras4B G12V/C118S G-domain))",
+        "a1-166 (A:1-166 (166 aa core G-domain))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 168 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6, 4], D=[4, 2])."
+    },
+    {
+      "target_id": "raf1_rbd",
+      "display_name": "Hs RAF1 / C-Raf RBD (P04049 · 55-132) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/raf1_rbd/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full78 (A:1-78 (78 aa RAF1 RBD, UniProt 55-132))",
+        "a15-78 (A:15-78 (64 aa RBD core))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 78 aa, dual full + core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[2, 4])."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 · P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
