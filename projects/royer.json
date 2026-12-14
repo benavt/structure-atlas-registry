@@ -118,7 +118,7 @@
         "full184 (A:1-184 (184 aa))",
         "core (A:14-184 (171 aa, excludes N-terminal amphipathic helix 1-13))"
       ],
-      "notes": "Canonical full-length Hs ARL2 (P36404) (184 aa, Homo sapiens, ARL (Microtubule/Mito)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+      "notes": "Canonical full-length Hs ARL2 (P36404) (184 aa, Homo sapiens, ARL (Microtubule/Mito)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives. X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=171 aa [A:14-184], refs 3DOE(GTP)/9M1K(GTP)/1KSH(GDP_PO4_DIAG), native GDP/GTP delta_tm suppressed; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_arl8b",
@@ -230,7 +230,7 @@
         "full181 (A:1-181 (181 aa))",
         "core (A:15-181 (167 aa, excludes N-terminal amphipathic helix 1-14))"
       ],
-      "notes": "Canonical full-length Hs ARL1 (P40616) (181 aa, Homo sapiens, ARL (Golgi)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives."
+      "notes": "Canonical full-length Hs ARL1 (P40616) (181 aa, Homo sapiens, ARL (Golgi)). 1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast full-length reference) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), dual full + G-domain core scopes, US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees, and R2 full PDB archives. X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=167 aa [A:15-181], refs 1UPT(GTP)/1R4A(GNP), native GDP/GTP delta_tm suppressed; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "at_arf1",
@@ -356,7 +356,7 @@
         "full (A:1-182 (182 aa))",
         "core (A:15-182 (168 aa, excludes N-terminal amphipathic helix 1-14))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 182 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=2)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 182 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=2). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=162 aa [A:16-177], refs 1FZQ(GDP)/4ZI3(GNP)/4GOJ(GNP), primary delta_tm_2_4zi3_minus_1_1fzq; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "sc_arf3",
@@ -426,7 +426,7 @@
         "full (A:1-193 (193 aa))",
         "core (A:1-181 (181 aa, G-domain excluding C-terminal HVR 182-193))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 193 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=2)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 193 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=2). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=179 aa [A:2-180], refs 9VNH(GDP)/6BCB(GSP)/1A2B(GSP), primary delta_tm_2_6bcb_minus_1_9vnh; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_ran",
@@ -440,7 +440,7 @@
         "full (A:1-216 (216 aa))",
         "core (A:1-180 (180 aa, G-domain excluding C-terminal tail 181-216))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 216 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 216 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=172 aa [A:9-180], refs 5CIQ(GDP)/4HB2(GNP)/1RRP(GNP), primary delta_tm_2_4hb2_minus_1_5ciq; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rac1",
@@ -454,7 +454,7 @@
         "full (A:1-192 (192 aa))",
         "core (A:1-177 (177 aa, G-domain excluding C-terminal HVR 178-192))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 192 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 192 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=172 aa [A:2-45, A:50-177], refs 8S1N(GDP)/3TH5(GNP)/1MH1(GNP), primary delta_tm_2_3th5_minus_1_8s1n; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_arf3",
@@ -622,7 +622,7 @@
         "full (A:1-191 (191 aa))",
         "core (A:1-177 (177 aa, G-domain excluding C-term HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 191 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 191 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=176 aa [A:2-177], refs 1AN0(GDP)/2ODB(GCP)/2QRZ(GCP), primary delta_tm_2_2odb_minus_1_1an0; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rheb",
@@ -636,7 +636,7 @@
         "full (A:1-184 (184 aa))",
         "core (A:1-169 (169 aa, G-domain core))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 184 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=8)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 184 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=8). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=167 aa [A:3-169], refs 1XTQ(GDP)/1XTR(GNP)/1XTS(GTP), primary delta_tm_2_1xtr_minus_1_1xtq; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rit1",
@@ -650,7 +650,7 @@
         "full (A:1-219 (219 aa))",
         "core (A:18-188 (171 aa, G-domain core))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 219 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=3)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 219 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=3). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=171 aa [A:18-188], refs 9MF1(GDP)/4KLZ(GDP), native GDP/GTP delta_tm suppressed; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_hras",
@@ -664,7 +664,7 @@
         "full (A:1-189 (189 aa))",
         "core (A:1-166 (166 aa, G-domain excluding C-term HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=7). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:1-166], refs 4Q21(GDP)/5P21(GNP), primary delta_tm_2_5p21_minus_1_4q21; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_kras4b",
@@ -678,7 +678,7 @@
         "full (A:1-189 (189 aa))",
         "core (A:1-166 (166 aa, G-domain excluding C-term HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=4, D=5). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:1-166], refs 4OBE(GDP)/6GOD(GNP)/6XI7(GNP), primary delta_tm_2_6god_minus_1_4obe; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_kras4b_g12c",
@@ -720,7 +720,7 @@
         "full (A:1-189 (189 aa))",
         "core (A:1-166 (166 aa, G-domain excluding C-term HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=5, D=6)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=5, D=6). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:1-166], refs 6ZIO(GDP)/5UHV(GNP)/3CON(GDP), primary delta_tm_2_5uhv_minus_1_6zio; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rab1b",
@@ -734,7 +734,7 @@
         "full (A:1-201 (201 aa))",
         "core (A:4-175 (172 aa, G-domain excluding C-term HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 201 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=5, D=3)."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 201 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=5, D=3). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=163 aa [A:4-67, A:75-173], refs 6SKU(GDP)/5SZH(GNP)/3NKV(GNP), primary delta_tm_2_5szh_minus_1_6sku; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rap1a",
@@ -748,7 +748,7 @@
         "full (A:1-184 (184 aa))",
         "core (A:1-167 (167 aa, G-domain excluding C-term HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 184 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6,4], D=[6,3])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 184 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6,4], D=[6,3]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=167 aa [A:1-167], refs 3KUC(GDP)/1C1Y(GTP), primary delta_tm_2_1c1y_minus_1_3kuc; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rab5a",
@@ -762,7 +762,7 @@
         "full (A:1-215 (215 aa))",
         "core (A:15-184 (170 aa, G-domain core))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 215 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4,4], D=[5,2])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 215 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4,4], D=[5,2]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=169 aa [A:15-183], refs 1TU4(GDP)/1R2Q(GNP), primary delta_tm_2_1r2q_minus_1_1tu4; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rab28",
@@ -776,7 +776,7 @@
         "full (A:1-221 (221 aa))",
         "core (A:15-191 (177 aa, G-domain core matching ensemble_1948_p51157))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 221 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4,4], D=[4,3])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 221 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4,4], D=[4,3]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=169 aa [A:15-183], refs 3E5H(GNP)/2HXS(G3D_DIAG), native GDP/GTP delta_tm suppressed; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rab8a",
@@ -790,7 +790,7 @@
         "full (A:1-207 (207 aa))",
         "core (A:6-176 (171 aa, G-domain core))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 207 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[10, 4], D=[6, 2])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 207 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[10, 4], D=[6, 2]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=162 aa [A:6-64, A:74-176], refs 4LHV(GDP)/4LHW(GNP), primary delta_tm_2_4lhw_minus_1_4lhv; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_rab11a",
@@ -804,7 +804,7 @@
         "full (A:1-216 (216 aa))",
         "core (A:8-177 (170 aa, G-domain core))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 216 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6, 4], D=[6, 3])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 216 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6, 4], D=[6, 3]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:8-173], refs 1OIV(GDP)/1YZK(GNP)/1OIW(GSP), primary delta_tm_2_1yzk_minus_1_1oiv; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hs_arf6_a5",
@@ -986,7 +986,7 @@
         "full (A:1-189 (189 aa full-length K-Ras4A))",
         "core (A:1-166 (166 aa catalytic G-domain excluding HVR))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[5, 3])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[5, 3]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:1-166], refs 4OBE(GDP)/6GOD(GNP)/6XI7(GNP), primary delta_tm_2_6god_minus_1_4obe; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "hras_wt_gdom",
@@ -1000,7 +1000,7 @@
         "full166 (A:1-166 (166 aa catalytic G-domain))",
         "a15-166 (A:15-166 (152 aa G-domain core))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 166 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6, 4], D=[4, 4])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 166 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6, 4], D=[4, 4]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:1-166], refs 4Q21(GDP)/5P21(GNP), primary delta_tm_2_5p21_minus_1_4q21; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "kras4b_wt_gdom",
@@ -1014,7 +1014,7 @@
         "full (A:1-168 (168 aa K-Ras4B G-domain C118S))",
         "core (A:1-166 (166 aa core G-domain))"
       ],
-      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 168 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[4, 2])."
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 168 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[4, 2]). X-ray reference similarity overlay tm-xray-v1.0 (official US-align Version 20260527 -I -u -outfmt 1, default common_pair_core=166 aa [A:1-166], refs 4OBE(GDP)/6GOD(GNP)/6XI7(GNP), primary delta_tm_2_6god_minus_1_4obe; strict atlas-score-bundle-v1 validated)."
     },
     {
       "target_id": "kras4b_g12d_gdom",
