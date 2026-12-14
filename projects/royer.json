@@ -975,6 +975,20 @@
       "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, Boltz-2 heterodimer reference; 643 aa complex, dual full + GTPase core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[6, 4], D=[4, 5])."
     },
     {
+      "target_id": "kras4a_wt_fl",
+      "display_name": "Hs K-Ras4A WT Full-Length (P01116-1 · 1-189) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/kras4a_wt_fl/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "full (A:1-189 (189 aa full-length K-Ras4A))",
+        "core (A:1-166 (166 aa catalytic G-domain excluding HVR))"
+      ],
+      "notes": "1,000 OpenProtein.AI Gibbs models (T=300 K, ESMFold2-Fast full-length reference; 189 aa, dual full + G-domain core scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, and Bonsai trees (P=[4, 4], D=[5, 3])."
+    },
+    {
       "target_id": "ensemble_1948_p51157",
       "display_name": "Rab-28 · P51157 (Dual-Registered from domenico)",
       "status": "sandbox_draft",
