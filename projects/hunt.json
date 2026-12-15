@@ -7,6 +7,94 @@
   "canonical_site": "https://structure-atlas-portal.unpopsci.workers.dev/p/hunt/",
   "access_mode": "private",
   "demo_site": null,
-  "staged_targets": [],
+  "staged_targets": [
+    {
+      "target_id": "hs_cftr_nbd1_wt",
+      "display_name": "Hs CFTR NBD1 WT (P13569 · 389-678) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cftr_nbd1_wt/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "A:1–290 · Full NBD1 WT",
+        "A:35–258 · NBD1 ABC Core"
+      ],
+      "notes": "1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, exact-sequence all-atom CFTR WT reference; 290 aa, 2 scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees (P=[6, 4], D=[3, 6]), and R2 full PDB archive; live pre-release on Unified Structure Atlas Portal."
+    },
+    {
+      "target_id": "hs_cftr_nbd1_f508del",
+      "display_name": "Hs CFTR NBD1 F508del (P13569 · 389-678 ΔF508) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cftr_nbd1_f508del/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "A:1–289 · Full NBD1 F508del",
+        "A:35–257 · NBD1 ABC Core ΔF508"
+      ],
+      "notes": "1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, ESMFold2-Fast exact-sequence reference; 289 aa, 2 scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees (P=[4, 4], D=[3, 2]), and R2 full PDB archive; live pre-release on Unified Structure Atlas Portal."
+    },
+    {
+      "target_id": "hs_cftr_nbd2_wt",
+      "display_name": "Hs CFTR NBD2 WT (P13569 · 1210-1443) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cftr_nbd2_wt/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "A:1–234 · Full NBD2 WT",
+        "A:15–220 · NBD2 Catalytic Core"
+      ],
+      "notes": "1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, exact-sequence all-atom CFTR WT reference; 234 aa, 2 scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees (P=[4, 5], D=[4, 4]), and R2 full PDB archive; live pre-release on Unified Structure Atlas Portal."
+    },
+    {
+      "target_id": "hs_cftr_nbd1_nbd2_wt",
+      "display_name": "Hs CFTR NBD1:NBD2 Heterodimer WT (P13569 · 389-678 : 1210-1443) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cftr_nbd1_nbd2_wt/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "A:1–290 + B:1–234 · Full NBD1:NBD2 Heterodimer",
+        "A:1–290 · NBD1 Chain Only",
+        "B:1–234 · NBD2 Chain Only"
+      ],
+      "notes": "1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, exact-sequence all-atom CFTR WT reference; 524 aa, 3 scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees (P=[4, 4, 4], D=[4, 5, 3]), and R2 full PDB archive; live pre-release on Unified Structure Atlas Portal."
+    },
+    {
+      "target_id": "hs_cftr_tmd1_nbd1_wt",
+      "display_name": "Hs CFTR TMD1-NBD1 WT (P13569 · 1-678) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cftr_tmd1_nbd1_wt/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "A:1–678 · Full TMD1–NBD1 Half-Channel",
+        "A:81–365 · TMD1 Domain",
+        "A:389–678 · NBD1 Domain"
+      ],
+      "notes": "1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, exact-sequence all-atom CFTR WT reference; 678 aa, 3 scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees (P=[4, 4, 6], D=[3, 4, 6]), and R2 full PDB archive; live pre-release on Unified Structure Atlas Portal."
+    },
+    {
+      "target_id": "hs_cftr_tmd2_nbd2_wt",
+      "display_name": "Hs CFTR TMD2-NBD2 WT (P13569 · 859-1480) · Gibbs-1000",
+      "status": "pre_release",
+      "model_count": 1000,
+      "structure_clustering_ref": "v0.5.7",
+      "target_url": "https://structure-atlas-portal.unpopsci.workers.dev/targets/hs_cftr_tmd2_nbd2_wt/",
+      "zenodo_sandbox_url": null,
+      "residue_scopes": [
+        "A:1–622 · Full TMD2–NBD2 Half-Channel",
+        "A:1–297 · TMD2 Domain",
+        "A:352–585 · NBD2 Domain"
+      ],
+      "notes": "1,000-model OpenProtein.AI Gibbs ensemble (T=300 K, exact-sequence all-atom CFTR WT reference; 622 aa, 3 scopes) with ProteinEBM Model 6 (t=0.10) + KBF heavy-atom scores (100%), US-align medoid TM matrices, exact C-alpha distance maps, Bonsai trees (P=[4, 4, 5], D=[4, 3, 3]), and R2 full PDB archive; live pre-release on Unified Structure Atlas Portal."
+    }
+  ],
   "targets": []
 }
